@@ -32,6 +32,10 @@ Then commit and push — anyone who clones the repo gets the skill automatically
 
 Creates a GitHub PR for the current branch by pulling context from the associated Jira ticket.
 
+**Requirements**
+- [`gh`](https://cli.github.com/) — GitHub CLI, authenticated (`gh auth login`)
+- **Ask Mo MCP server** — provides the `mcp__ask-mo__get_jira_ticket` tool used to fetch Jira ticket details. Ask your team admin for access and setup instructions.
+
 **Usage**
 
 ```
@@ -42,6 +46,6 @@ Creates a GitHub PR for the current branch by pulling context from the associate
 
 **What it does**
 - Extracts the Jira ticket ID from your branch name
-- Fetches the ticket summary and description
+- Fetches the ticket summary and description via the Ask Mo MCP server
 - Drafts a full PR body (context, description, test notes, QA steps, security, screenshots)
 - Shows a preview and asks for confirmation before creating
